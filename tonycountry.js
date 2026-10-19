@@ -4,17 +4,7 @@
 // precoRegulagem e negociar são opcionais e controlam a exibição do preço no catálogo.
 const produtosTonyCountry = [
 
-    {
-        nome: "Boné Tony Country Bola Mais",
-        categoria: "tonycountry",
-        preco: "R$ 180,00",
-        precoRegulagem: "R$ 220,00",
-        imagens: [
-            "imagens/tony country/bolamais1.jpg",
-            "imagens/tony country/bolamais2.jpg"
-        ],
-        whatsapp: "Salve Caio! Quero encomendar o Boné Tony Country Bola Mais."
-    },
+
     {
         nome: "Boné Tony Country Irmãos",
         categoria: "tonycountry",
