@@ -12,8 +12,14 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="loja.css">
+    <link rel="stylesheet" href="natal.css">
 </head>
 <body>
+    <div class="natal-faixa">
+        <span aria-hidden="true">✦</span>
+        <p>NATAL NA QUEBRADA <span class="natal-faixa-divisor">/</span> Presente com arte. Presença com atitude.</p>
+        <span aria-hidden="true">✦</span>
+    </div>
     <!-- Camada escura que fecha o painel de filtros ao ser selecionada. -->
     <div id="overlayMenu" class="overlay-menu" onclick="toggleMenuLateral()"></div>
 
@@ -38,6 +44,11 @@
 
     <!-- Cabeçalho da loja: identidade, navegação e pesquisa. -->
     <header class="header-loja">
+        <div class="natal-luzes" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
         <div class="container">
             <div class="nav-topo">
                 <h1 class="logo">CAIO <span>CROCHÊ 🧢</span></h1>
@@ -58,15 +69,31 @@
 
     <!-- Apresentação principal da coleção e acesso rápido à vitrine. -->
     <section class="hero-loja">
+        <div class="natal-enfeites" aria-hidden="true">
+            <span class="natal-bola natal-bola-vermelha"></span>
+            <span class="natal-bola natal-bola-dourada"></span>
+            <span class="natal-bola natal-bola-verde"></span>
+            <span class="natal-estrela natal-estrela-um">✦</span>
+            <span class="natal-estrela natal-estrela-dois">✧</span>
+            <span class="natal-estrela natal-estrela-tres">✦</span>
+        </div>
         <div class="container hero-conteudo">
+            <div class="natal-edicao"><span aria-hidden="true">✦</span> EDIÇÃO DE NATAL <span class="natal-edicao-ano">2026</span></div>
             <span class="hero-selo"><i class="fa-solid fa-circle"></i> FEITO À MÃO • FEITO PRA VOCÊ</span>
             <h2>Arte que veste.<br><span>Atitude que fica.</span></h2>
             <p>Bonés de crochê autorais, criados um a um para quem não segue o padrão.</p>
             <a class="hero-cta" href="#vitrine">Explorar coleção <i class="fa-solid fa-arrow-down"></i></a>
+            <div class="natal-recado"><i class="fa-solid fa-gift" aria-hidden="true"></i> Neste Natal, presenteie originalidade.</div>
             <div class="hero-nota"><span>01 /</span> Cada peça tem sua própria história.</div>
         </div>
         <div class="hero-imagem" role="img" aria-label="Boné Louis Vuitton de crochê colorido"></div>
     </section>
+
+    <div class="natal-fita" aria-label="Feito à mão. Presente com identidade. Natal na quebrada.">
+        <span>FEITO À MÃO</span><span aria-hidden="true">✦</span>
+        <span>PRESENTE COM IDENTIDADE</span><span aria-hidden="true">✦</span>
+        <span>NATAL NA QUEBRADA</span><span aria-hidden="true">✦</span>
+    </div>
 
     <!-- Galeria horizontal de referências; cada item abre uma foto ampliada. -->
     <div class="container">
@@ -173,6 +200,7 @@
     <!-- Catálogo: título, ordenação, filtros e cards criados pelo script.js. -->
     <main class="container" id="vitrine">
         <div class="secao-titulo">
+            <span class="natal-vitrine-selo"><i class="fa-solid fa-gift" aria-hidden="true"></i> Natal com a sua essência</span>
             <span class="eyebrow">A COLEÇÃO</span>
             <h2>Seu próximo favorito.</h2>
             <p>Peças autorais feitas à mão. Toque em um modelo para ver os detalhes.</p>
@@ -207,6 +235,7 @@
 
     <!-- Créditos e informações finais da página. -->
     <footer>
+        <div class="natal-footer"><span aria-hidden="true">✦</span> Feliz Natal, família. Que não falte arte, união e atitude. <span aria-hidden="true">✦</span></div>
         <p>&copy; 2026 Caio Crochê — Desenvolvido por Lucas Reginato. Todos os direitos reservados. Arte e atitude na quebrada. 🧢</p>
     </footer>
 
