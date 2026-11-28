@@ -47,6 +47,27 @@ body {
     transform: scaleX(-1) rotate(-14deg);
 }
 
+/* Cards sem gorro recebem um cordão leve com luzes e bolinhas no canto. */
+.bone-card::after {
+    content: none;
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 4;
+    width: 100%;
+    aspect-ratio: 4 / 1;
+    background: url('imagens/natal/enfeite-card.svg') top center / 100% auto no-repeat;
+    pointer-events: none;
+    animation: natal-brilho 4s ease-in-out infinite alternate;
+}
+
+.bone-card:nth-child(4n + 2)::after,
+.bone-card:nth-child(4n + 3)::after { content: ''; }
+
+.bone-card:nth-child(4n + 3)::after {
+    transform: scaleX(-1);
+    animation-delay: -2s;
+}
+
 .logo { position: relative; width: fit-content; }
 .logo::before, .natal-vitrine-selo::after {
     content: '';
@@ -322,6 +343,7 @@ footer { border-top-color: #f1cf8333; }
 @media (max-width: 600px) {
     .bone-card::before { width: 47px; }
     .bone-card:nth-child(4n)::before { content: none; }
+    .bone-card:nth-child(4n)::after { content: ''; animation-delay: -1s; }
     .logo::before { width: 30px; top: -17px; left: -8px; }
     .natal-pisca-fundo { background-size: 720px 260px; background-position: center 130px; }
     .natal-papai-noel { width: 100px; right: 10px; bottom: 12px; }
@@ -346,6 +368,6 @@ footer { border-top-color: #f1cf8333; }
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; }
-    .natal-luzes span, .natal-pisca-fundo { animation: none; }
+    .natal-luzes span, .natal-pisca-fundo, .bone-card::after { animation: none; }
     .bone-card, .produto-img, .hero-cta { transition: none; }
 }
