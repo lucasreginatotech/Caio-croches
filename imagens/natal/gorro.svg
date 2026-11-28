@@ -1,15 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 88" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 104" fill="none">
   <defs>
-    <linearGradient id="feltro" x1="20" y1="20" x2="79" y2="66" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#f95661"/><stop offset=".55" stop-color="#cf253e"/><stop offset="1" stop-color="#8f142b"/>
+    <linearGradient id="veludo" x1="31" y1="24" x2="74" y2="83" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff6673"/><stop offset=".35" stop-color="#e5344d"/><stop offset=".76" stop-color="#bc1836"/><stop offset="1" stop-color="#88132c"/>
     </linearGradient>
-    <linearGradient id="pelucia" x1="50" y1="58" x2="50" y2="78" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fffdf5"/><stop offset="1" stop-color="#d6e1d8"/>
+    <linearGradient id="dobra" x1="70" y1="21" x2="91" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#df304b"/><stop offset="1" stop-color="#99112e"/>
     </linearGradient>
+    <linearGradient id="la" x1="50" y1="74" x2="50" y2="95" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffef7"/><stop offset=".55" stop-color="#f5f0e5"/><stop offset="1" stop-color="#d6d8cf"/>
+    </linearGradient>
+    <radialGradient id="pompo"><stop offset=".35" stop-color="#fffef8"/><stop offset="1" stop-color="#dfdfd4"/></radialGradient>
   </defs>
-  <path d="M14 64C22 46 26 13 51 10c19-2 29 11 30 32L68 47c0-12-3-19-8-20 2 13 13 25 17 38Z" fill="url(#feltro)" stroke="#7f1428" stroke-width="2"/>
-  <path d="M30 49c3-14 7-23 17-29" stroke="#ff9193" stroke-width="3" stroke-linecap="round" opacity=".55"/>
-  <path d="M67 35c6-3 14-1 17 4s1 13-4 16-13 1-16-4-2-12 3-16Z" fill="#fffdf5"/>
-  <path d="M12 60c17-4 48-4 65 1 5 2 6 15 1 18-18-3-49-4-67-1-6-3-5-15 1-18Z" fill="url(#pelucia)" stroke="#fffdf5" stroke-width="2"/>
-  <path d="m18 65-1 7m12-8-1 7m13-7v7m13-6v7m12-6 1 7" stroke="#b9cbbf" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+  <!-- Tecido com volume, ponta caída e costura discreta. -->
+  <path d="M17 79c7-14 13-39 23-52C51 12 66 8 80 14c14 6 21 20 21 40l-17 4c-1-13-5-21-13-23 0 14 8 31 13 46Z" fill="url(#veludo)" stroke="#84192f" stroke-width="1.2"/>
+  <path d="M70 20c-5 5-7 12-6 22 3-7 5-9 9-7 7 3 10 11 11 23l17-4C98 35 88 21 70 20Z" fill="url(#dobra)"/>
+  <path d="M28 67c5-19 13-37 25-43" stroke="#ff9b9d" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <path d="M34 71c5-15 10-26 17-34" stroke="#f7808d" stroke-width="1" stroke-dasharray="2 3" stroke-linecap="round" opacity=".6"/>
+  <path d="M68 48c2 11 7 20 11 26" stroke="#7c152d" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+  <!-- Pom pom e barra com acabamento de lã. -->
+  <path d="M93 45c3-3 7-2 9 0 4-1 7 2 7 5 4 2 5 6 2 9 1 4-2 7-6 7-2 4-6 5-9 2-4 2-8-1-8-4-4-1-6-5-3-8-2-5 2-10 8-11Z" fill="url(#pompo)"/>
+  <path d="m94 50-2 4m10-3 2 3m-8 6 2 3" stroke="#fffef9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M14 75c21-5 50-4 72 2 4 1 7 4 6 8 2 4-1 8-5 9-23-5-50-6-73-2-5 1-8-2-7-6-2-4 1-9 7-11Z" fill="url(#la)" stroke="#fffdf5" stroke-width="1.5"/>
+  <path d="m17 80-2 6m12-7-1 7m13-7-1 7m13-7v7m12-6 1 7m11-5 1 6m9-4 1 5" stroke="#d7d6cc" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+  <path d="M15 78c20-4 48-3 69 2" stroke="#fffef9" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Raminho natalino na barra. -->
+  <path d="M72 79c-7 1-11-2-12-7 5-2 11 0 12 7Z" fill="#245a3b"/>
+  <path d="M72 79c-1-6 3-11 8-11 2 5-1 10-8 11Z" fill="#347648"/>
+  <circle cx="72" cy="80" r="3" fill="#cf2742"/><circle cx="76" cy="82" r="2.5" fill="#a91935"/>
+  <circle cx="71" cy="79" r=".8" fill="#ffb4a7"/>
 </svg>

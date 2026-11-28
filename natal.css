@@ -21,23 +21,56 @@ body {
     animation: natal-brilho 5s ease-in-out infinite alternate;
 }
 
-/* O gorro fica no canto da foto, sem cobrir o centro do boné ou os controles. */
+/* Gorros em pontos de destaque; o centro das fotos continua livre. */
 .bone-card { position: relative; }
 .bone-card::before {
-    content: '';
+    content: none;
     position: absolute;
-    top: 5px;
-    left: 5px;
+    top: 3px;
+    left: 3px;
     z-index: 4;
-    width: clamp(48px, 5.5vw, 76px);
-    aspect-ratio: 100 / 88;
+    width: clamp(48px, 4.8vw, 64px);
+    aspect-ratio: 120 / 104;
     background: url('imagens/natal/gorro.svg') center / contain no-repeat;
-    transform: rotate(-17deg);
+    transform: rotate(-14deg);
+    transform-origin: center 80%;
     pointer-events: none;
-    filter: drop-shadow(0 3px 4px #0006);
+    filter: drop-shadow(0 3px 3px #0005);
 }
 
-.bone-card:nth-child(even)::before { transform: rotate(-8deg); }
+.bone-card:nth-child(4n + 1)::before,
+.bone-card:nth-child(4n)::before { content: ''; }
+
+.bone-card:nth-child(4n)::before {
+    left: auto;
+    right: 3px;
+    transform: scaleX(-1) rotate(-14deg);
+}
+
+.logo { position: relative; width: fit-content; }
+.logo::before, .natal-vitrine-selo::after {
+    content: '';
+    position: absolute;
+    background: url('imagens/natal/gorro.svg') center / contain no-repeat;
+    aspect-ratio: 120 / 104;
+    pointer-events: none;
+    filter: drop-shadow(0 2px 2px #0005);
+}
+
+.logo::before {
+    width: 34px;
+    left: -10px;
+    top: -20px;
+    transform: rotate(-24deg);
+}
+
+.natal-vitrine-selo { position: relative; }
+.natal-vitrine-selo::after {
+    width: 43px;
+    right: -19px;
+    top: -24px;
+    transform: scaleX(-1) rotate(-18deg);
+}
 
 .natal-papai-noel {
     position: absolute;
@@ -287,6 +320,9 @@ footer { border-top-color: #f1cf8333; }
 }
 
 @media (max-width: 600px) {
+    .bone-card::before { width: 47px; }
+    .bone-card:nth-child(4n)::before { content: none; }
+    .logo::before { width: 30px; top: -17px; left: -8px; }
     .natal-pisca-fundo { background-size: 720px 260px; background-position: center 130px; }
     .natal-papai-noel { width: 100px; right: 10px; bottom: 12px; }
     .hero-nota { max-width: calc(100% - 100px); line-height: 1.7; min-height: 38px; }
