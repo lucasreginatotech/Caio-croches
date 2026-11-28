@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <filter id="halo" x="-200%" y="-150%" width="500%" height="400%"><feGaussianBlur stdDeviation="5"/></filter>
+    <g id="lampada">
+      <ellipse cy="12" rx="9" ry="13" fill="currentColor" opacity=".55" filter="url(#halo)"/>
+      <path d="M-3 0h6v7h-6z" fill="#657052"/>
+      <ellipse cy="12" rx="4" ry="7" fill="currentColor"/>
+      <ellipse cx="-1" cy="10" rx="1" ry="3" fill="#fff" opacity=".8"/>
+    </g>
+  </defs>
+  <path d="M-30 34Q300 210 600 106T1230 34" stroke="#526145" stroke-width="2"/>
+  <path d="M-30 232Q300 113 600 230T1230 232" stroke="#3c503c" stroke-width="2"/>
+  <g color="#ff6675"><use href="#lampada" x="35" y="65"/><use href="#lampada" x="290" y="127"/><use href="#lampada" x="545" y="122"/><use href="#lampada" x="800" y="58"/><use href="#lampada" x="1055" y="32"/></g>
+  <g color="#f5d384"><use href="#lampada" x="120" y="95"/><use href="#lampada" x="375" y="133"/><use href="#lampada" x="630" y="96"/><use href="#lampada" x="885" y="43"/><use href="#lampada" x="1140" y="35"/></g>
+  <g color="#b6f23b"><use href="#lampada" x="205" y="116"/><use href="#lampada" x="460" y="131"/><use href="#lampada" x="715" y="75"/><use href="#lampada" x="970" y="34"/></g>
+  <g color="#f5d384"><use href="#lampada" x="35" y="211"/><use href="#lampada" x="290" y="184"/><use href="#lampada" x="545" y="210"/><use href="#lampada" x="800" y="272"/><use href="#lampada" x="1055" y="273"/></g>
+  <g color="#ff6675"><use href="#lampada" x="120" y="195"/><use href="#lampada" x="375" y="187"/><use href="#lampada" x="630" y="241"/><use href="#lampada" x="885" y="281"/><use href="#lampada" x="1140" y="258"/></g>
+  <g color="#b6f23b"><use href="#lampada" x="205" y="186"/><use href="#lampada" x="460" y="195"/><use href="#lampada" x="715" y="259"/><use href="#lampada" x="970" y="281"/></g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" fill="none">
+  <defs>
+    <linearGradient id="roupa" x1="80" y1="94" x2="163" y2="204" gradientUnits="userSpaceOnUse"><stop stop-color="#ed5060"/><stop offset="1" stop-color="#a31932"/></linearGradient>
+    <linearGradient id="presente" x1="45" y1="211" x2="156" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#33724b"/><stop offset="1" stop-color="#153d2c"/></linearGradient>
+  </defs>
+  <!-- Caixas de presente que servem de assento. -->
+  <ellipse cx="120" cy="271" rx="110" ry="8" fill="#000" opacity=".3"/>
+  <rect x="39" y="210" width="125" height="60" rx="4" fill="url(#presente)" stroke="#8aad673d"/>
+  <rect x="34" y="204" width="135" height="15" rx="3" fill="#39744b"/>
+  <path d="M91 204h19v66H91z" fill="#edcc83"/>
+  <rect x="166" y="234" width="45" height="36" rx="3" fill="#a52b3e"/>
+  <rect x="162" y="229" width="53" height="10" rx="2" fill="#dd4655"/>
+  <path d="M184 229h9v41h-9z" fill="#edcc83"/>
+  <path d="M188 230c-27-6-20-22-10-16 7 5 10 16 10 16Zm0 0c22-6 24-22 13-17-9 3-13 17-13 17Z" stroke="#edcc83" stroke-width="4"/>
+  <!-- Pernas penduradas na borda da caixa. -->
+  <path d="m88 182-7 48 24 3 16-45m9-1 8 44 24-2-4-49" fill="url(#roupa)"/>
+  <path d="m80 224 27 3-2 12-26-3m57-8 27-3 2 12-28 3" fill="#fff6e9"/>
+  <path d="M78 234c-9 3-13 9-12 15 7 5 26 3 38-2l1-12m33 2 3 13c15 4 31 1 32-5-2-7-10-10-11-10" fill="#23292a"/>
+  <!-- Casaco, braços e cinto. -->
+  <path d="M82 107c-23 1-36 22-35 48l19 4 14-27m72-22c15 3 21 11 26 3l15-30 14 8c-7 39-22 60-49 45" fill="url(#roupa)" stroke="#a51f36" stroke-width="2"/>
+  <path d="m190 79 20 9-5 14-20-10M45 149l24 5-2 13-23-5" fill="#fff6e9"/>
+  <path d="M192 81c-8-12-4-18 0-17l4 7c-2-14 5-23 8-17l-1 13c10-13 16-9 13-3l-7 10c14-5 16 3 5 9l-8 5" fill="#f5c8a2"/>
+  <ellipse cx="55" cy="172" rx="11" ry="13" fill="#f5c8a2"/>
+  <path d="M81 110c-12 22-16 54-10 77 21 18 67 20 90-2 4-27-1-55-16-75Z" fill="url(#roupa)"/>
+  <path d="M111 128h12v65h-12z" fill="#fff6e9"/>
+  <path d="M69 166c30 8 63 8 93-1l1 17c-31 9-64 9-94-1Z" fill="#26292a"/>
+  <rect x="106" y="168" width="24" height="18" rx="3" fill="#edcc83"/><rect x="112" y="173" width="12" height="8" rx="1" fill="#26292a"/>
+  <!-- Rosto, barba e gorro. -->
+  <ellipse cx="117" cy="87" rx="40" ry="36" fill="#fff6e9"/>
+  <ellipse cx="117" cy="78" rx="30" ry="29" fill="#f5c8a2"/>
+  <path d="M84 82c-11 26 5 51 34 58 27-9 40-31 31-58-7 12-15 17-32 17S93 95 84 82Z" fill="#fff6e9"/>
+  <path d="M101 107c10 10 22 10 32 0" stroke="#d9ddcf" stroke-width="3" stroke-linecap="round"/>
+  <path d="M89 61c-1-29 19-49 43-41 20 5 24 20 27 37l-18 3c-1-11-4-18-10-19l-2 22Z" fill="url(#roupa)"/>
+  <rect x="83" y="53" width="65" height="16" rx="8" fill="#fff6e9"/>
+  <circle cx="158" cy="61" r="12" fill="#fff6e9"/>
+  <path d="M99 77q4-4 8 0m20 0q4-4 8 0" stroke="#41352e" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="117" cy="87" rx="8" ry="6" fill="#eaa17e"/>
+  <path d="M115 91c-10-9-19-5-23 2 9 6 17 6 25 0 8 6 16 6 25 0-4-7-13-11-23-2" fill="#fffdf6"/>
+  <circle cx="96" cy="86" r="5" fill="#eaa17e" opacity=".5"/><circle cx="138" cy="86" r="5" fill="#eaa17e" opacity=".5"/>
+</svg>

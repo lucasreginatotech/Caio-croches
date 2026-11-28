@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 88" fill="none">
+  <defs>
+    <linearGradient id="feltro" x1="20" y1="20" x2="79" y2="66" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f95661"/><stop offset=".55" stop-color="#cf253e"/><stop offset="1" stop-color="#8f142b"/>
+    </linearGradient>
+    <linearGradient id="pelucia" x1="50" y1="58" x2="50" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffdf5"/><stop offset="1" stop-color="#d6e1d8"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 64C22 46 26 13 51 10c19-2 29 11 30 32L68 47c0-12-3-19-8-20 2 13 13 25 17 38Z" fill="url(#feltro)" stroke="#7f1428" stroke-width="2"/>
+  <path d="M30 49c3-14 7-23 17-29" stroke="#ff9193" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <path d="M67 35c6-3 14-1 17 4s1 13-4 16-13 1-16-4-2-12 3-16Z" fill="#fffdf5"/>
+  <path d="M12 60c17-4 48-4 65 1 5 2 6 15 1 18-18-3-49-4-67-1-6-3-5-15 1-18Z" fill="url(#pelucia)" stroke="#fffdf5" stroke-width="2"/>
+  <path d="m18 65-1 7m12-8-1 7m13-7v7m13-6v7m12-6 1 7" stroke="#b9cbbf" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+</svg>
