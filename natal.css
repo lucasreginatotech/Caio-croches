@@ -21,18 +21,21 @@ body {
     animation: natal-brilho 5s ease-in-out infinite alternate;
 }
 
-/* Gorros em pontos de destaque; o centro das fotos continua livre. */
-.bone-card { position: relative; }
+/* Gorros apoiados nas quinas, com espaço entre as fileiras para a ponta. */
+.produtos-grid { padding-top: 32px; row-gap: 32px; }
+.bone-card { position: relative; overflow: visible; }
+.bone-card .imagem-container { border-radius: 3px 3px 0 0; }
+.bone-card .card-conteudo { border-radius: 0 0 3px 3px; }
 .bone-card::before {
     content: none;
     position: absolute;
-    top: 3px;
-    left: 3px;
+    top: -27px;
+    left: -13px;
     z-index: 4;
     width: clamp(48px, 4.8vw, 64px);
     aspect-ratio: 120 / 104;
     background: url('imagens/natal/gorro.svg') center / contain no-repeat;
-    transform: rotate(-14deg);
+    transform: rotate(-32deg);
     transform-origin: center 80%;
     pointer-events: none;
     filter: drop-shadow(0 3px 3px #0005);
@@ -43,16 +46,16 @@ body {
 
 .bone-card:nth-child(4n)::before {
     left: auto;
-    right: 3px;
-    transform: scaleX(-1) rotate(-14deg);
+    right: -13px;
+    transform: scaleX(-1) rotate(-32deg);
 }
 
-/* Cards sem gorro recebem um cordão leve com luzes e bolinhas no canto. */
+/* Todos os cards recebem o cordão, por baixo dos gorros. */
 .bone-card::after {
-    content: none;
+    content: '';
     position: absolute;
     inset: 0 0 auto;
-    z-index: 4;
+    z-index: 3;
     width: 100%;
     aspect-ratio: 4 / 1;
     background: url('imagens/natal/enfeite-card.svg') top center / 100% auto no-repeat;
@@ -60,10 +63,7 @@ body {
     animation: natal-brilho 4s ease-in-out infinite alternate;
 }
 
-.bone-card:nth-child(4n + 2)::after,
-.bone-card:nth-child(4n + 3)::after { content: ''; }
-
-.bone-card:nth-child(4n + 3)::after {
+.bone-card:nth-child(even)::after {
     transform: scaleX(-1);
     animation-delay: -2s;
 }
@@ -341,9 +341,9 @@ footer { border-top-color: #f1cf8333; }
 }
 
 @media (max-width: 600px) {
-    .bone-card::before { width: 47px; }
+    .produtos-grid { padding-top: 27px; row-gap: 26px; }
+    .bone-card::before { width: 47px; top: -20px; left: -7px; }
     .bone-card:nth-child(4n)::before { content: none; }
-    .bone-card:nth-child(4n)::after { content: ''; animation-delay: -1s; }
     .logo::before { width: 30px; top: -17px; left: -8px; }
     .natal-pisca-fundo { background-size: 720px 260px; background-position: center 130px; }
     .natal-papai-noel { width: 100px; right: 10px; bottom: 12px; }
