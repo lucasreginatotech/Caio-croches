@@ -2,6 +2,17 @@
 // Cada objeto representa um modelo; imagens guarda as fotos e categoria liga o item aos filtros.
 // precoRegulagem e negociar são opcionais e controlam a exibição do preço no catálogo.
 const produtosTimes = [
+    {
+        nome: "Boné Real Madrid",
+        categoria: "times",
+        preco: "R$ 399,99",
+        imagens: [
+            "imagens/times/real .jpeg",
+            "imagens/times/real 2.jpeg",
+            "imagens/times/real 3.jpeg"
+        ],
+        whatsapp: "Salve Caio! Quero encomendar o Boné Real Madrid."
+    },
     // LISTA DE PRODUTOS - TIMES
 
     {
