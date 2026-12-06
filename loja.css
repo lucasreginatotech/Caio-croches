@@ -280,6 +280,11 @@ body {
     transition: transform .45s;
 }
 
+/* Centraliza o boné na foto de capa, que tem mais espaço acima da peça. */
+.produto-img[src="imagens/quiksilver/quik rosa.jpeg"] {
+    object-position: center bottom;
+}
+
 .bone-card:hover .produto-img {
     transform: scale(1.04);
 }
