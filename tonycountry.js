@@ -80,7 +80,9 @@ const produtosTonyCountry = [
         nome: "Boné Tony Country Branco",
         categoria: "tonycountry",
         preco: "R$ 180,00",
-        precoRegulagem: "R$ 220,00",
+        precoDescricao: "só o símbolo",
+        precoRegulagem: "R$ 200,00",
+        precoNome: "R$ 280,00",
         imagens: [
             "imagens/tony country/tonycountrybranco1.jpg"
         ],

@@ -63,8 +63,9 @@ function carregarProdutos() {
                 <h3 class="bone-titulo">${produto.nome}</h3>
                 <p class="bone-descricao">Crochê artesanal de alta qualidade.</p>
                 <div class="preco-bloco ${produto.negociar ? 'preco-negociavel' : ''}">
-                    <span class="preco">${produto.preco}</span>
-                    ${produto.negociar ? '<span class="preco-regulagem negociacao-label">A negociar</span>' : produto.precoRegulagem ? `<span class="preco-regulagem">ou <strong>${produto.precoRegulagem}</strong> com regulagem</span>` : ''}
+                    <span class="preco">${produto.preco}${produto.precoDescricao ? ` <span class="preco-descricao">${produto.precoDescricao}</span>` : ''}</span>
+                    ${produto.negociar ? '<span class="preco-regulagem negociacao-label">A negociar</span>' : produto.precoRegulagem ? `<span class="preco-regulagem">${produto.precoNome ? '' : 'ou '}<strong>${produto.precoRegulagem}</strong> ${produto.precoNome ? 'símbolo e regulagem' : 'com regulagem'}</span>` : ''}
+                    ${produto.precoNome ? `<span class="preco-regulagem"><strong>${produto.precoNome}</strong> símbolo e nome</span>` : ''}
                 </div>
                 <span class="card-parcelamento"><i class="fa-regular fa-credit-card"></i> Parcele em até 10x sem juros</span>
                 <span class="btn-whatsapp">Ver Detalhes 🔍</span>
@@ -188,10 +189,12 @@ function atualizarConteudoModal() {
     if (!produtoAtualModal) return;
     document.getElementById('modalImg').src = produtoAtualModal.imagens[0];
     document.getElementById('modalTitulo').innerText = produtoAtualModal.nome;
-    document.getElementById('modalPreco').innerText = produtoAtualModal.preco;
+    document.getElementById('modalPreco').textContent = `${produtoAtualModal.preco}${produtoAtualModal.precoDescricao ? ` ${produtoAtualModal.precoDescricao}` : ''}`;
     const precoRegulagem = document.getElementById('modalPrecoRegulagem');
     precoRegulagem.textContent = produtoAtualModal.negociar
         ? 'A negociar pelo WhatsApp'
+        : produtoAtualModal.precoNome
+            ? `${produtoAtualModal.precoRegulagem} símbolo e regulagem\n${produtoAtualModal.precoNome} símbolo e nome`
         : produtoAtualModal.precoRegulagem
             ? `ou ${produtoAtualModal.precoRegulagem} com regulagem`
             : '';
@@ -201,7 +204,7 @@ function atualizarConteudoModal() {
     btnZap.textContent = produtoAtualModal.negociar ? 'Negociar pelo WhatsApp' : 'Pedir no WhatsApp ⚡';
     const mensagemWhatsapp = produtoAtualModal.negociar
         ? `Salve Caio! Quero negociar o valor do ${produtoAtualModal.nome}.`
-        : `${produtoAtualModal.whatsapp}${produtoAtualModal.precoRegulagem ? ` Opções: ${produtoAtualModal.preco} ou ${produtoAtualModal.precoRegulagem} com regulagem.` : ''}`;
+        : `${produtoAtualModal.whatsapp}${produtoAtualModal.precoNome ? ` Opções: ${produtoAtualModal.preco} ${produtoAtualModal.precoDescricao}; ${produtoAtualModal.precoRegulagem} símbolo e regulagem; ${produtoAtualModal.precoNome} símbolo e nome.` : produtoAtualModal.precoRegulagem ? ` Opções: ${produtoAtualModal.preco} ou ${produtoAtualModal.precoRegulagem} com regulagem.` : ''}`;
     btnZap.href = `https://wa.me/5511948975863?text=${encodeURIComponent(mensagemWhatsapp)}`;
 
     const divTroca = document.getElementById('modalBotoesTroca');

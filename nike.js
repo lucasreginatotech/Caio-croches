@@ -3,6 +3,21 @@
 // precoRegulagem e negociar são opcionais e controlam a exibição do preço no catálogo.
 const produtosNike = [
     {
+        nome: "Boné Nike Rosa e Preto",
+        categoria: "nike",
+        preco: "R$ 180,00",
+        precoDescricao: "só o símbolo",
+        precoRegulagem: "R$ 200,00",
+        precoNome: "R$ 280,00",
+        imagens: [
+            "imagens/nike/nk rosa.jpeg",
+            "imagens/nike/nk rosa 1.jpeg",
+            "imagens/nike/nk rosa 2.jpeg",
+            "imagens/nike/nk rosa 3.jpeg"
+        ],
+        whatsapp: "Salve Caio! Quero encomendar o Boné Nike Rosa e Preto."
+    },
+    {
         nome: "Boné Nike Brasil",
         categoria: "nike",
         preco: "R$ 280,00",

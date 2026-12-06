@@ -15,7 +15,9 @@ const produtosEcko = [
         nome: "Boné Ecko Preto e Vermelho",
         categoria: "ecko",
         preco: "R$ 180,00",
-        precoRegulagem: "R$ 220,00",
+        precoDescricao: "só o símbolo",
+        precoRegulagem: "R$ 200,00",
+        precoNome: "R$ 280,00",
         imagens: [
             "imagens/ecko/ec1.jpg",
             "imagens/ecko/ec2.jpg",

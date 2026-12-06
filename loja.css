@@ -318,6 +318,12 @@ body {
     line-height: 1.4;
 }
 
+.preco-descricao {
+    color: #9ca292;
+    font-size: .7rem;
+    font-weight: 400;
+}
+
 .preco-regulagem strong {
     color: #e5e9dc;
     font-weight: 700;
@@ -775,6 +781,7 @@ footer {
 }
 
 #modalPrecoRegulagem {
+    white-space: pre-line;
     margin-top: 4px;
     color: #aeb49f;
     font-size: .8rem;

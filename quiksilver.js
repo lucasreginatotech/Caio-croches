@@ -3,6 +3,63 @@
 // precoRegulagem e negociar são opcionais e controlam a exibição do preço no catálogo.
 const produtosQuiksilver = [
     {
+        nome: "Boné Quiksilver Letreiro Azul",
+        categoria: "quiksilver",
+        preco: "R$ 380,00",
+        imagens: [
+            "imagens/nike/quik letreiro 1.jpeg",
+            "imagens/nike/quik letreiro 2.jpeg",
+            "imagens/nike/quik letreiro 3.jpeg"
+        ],
+        whatsapp: "Salve Caio! Quero encomendar o Boné Quiksilver Letreiro Azul."
+    },
+    {
+        nome: "Boné Quiksilver Preto e Roxo",
+        categoria: "quiksilver",
+        preco: "R$ 380,00",
+        imagens: [
+            "imagens/nike/quik roxo.jpeg",
+            "imagens/nike/quik roxo 1.jpeg",
+            "imagens/nike/quik roxo 2.jpeg"
+        ],
+        whatsapp: "Salve Caio! Quero encomendar o Boné Quiksilver Preto e Roxo."
+    },
+    {
+        nome: "Boné Quiksilver Preto e Prata",
+        categoria: "quiksilver",
+        preco: "R$ 280,00",
+        imagens: [
+            "imagens/quiksilver/quik preto 1.jpeg",
+            "imagens/quiksilver/quik preto 2.jpeg",
+            "imagens/quiksilver/quik preto 3.jpeg",
+            "imagens/quiksilver/quik preto 4.jpeg"
+        ],
+        whatsapp: "Salve Caio! Quero encomendar o Boné Quiksilver Preto e Prata."
+    },
+    {
+        nome: "Boné Quiksilver Rosa",
+        categoria: "quiksilver",
+        preco: "R$ 380,00",
+        imagens: [
+            "imagens/quiksilver/quik rosa.jpeg",
+            "imagens/quiksilver/quik rosa 1.jpeg",
+            "imagens/quiksilver/quik rosa 2.jpeg"
+        ],
+        whatsapp: "Salve Caio! Quero encomendar o Boné Quiksilver Rosa."
+    },
+    {
+        nome: "Boné Quiksilver Prata",
+        categoria: "quiksilver",
+        preco: "R$ 380,00",
+        imagens: [
+            "imagens/quiksilver/quik branco.jpeg",
+            "imagens/quiksilver/quik branco 1.jpeg",
+            "imagens/quiksilver/quik branco 2.jpeg",
+            "imagens/quiksilver/quik branco 3.jpeg"
+        ],
+        whatsapp: "Salve Caio! Quero encomendar o Boné Quiksilver Prata."
+    },
+    {
         nome: "Boné Quiksilver Azul Claro",
         categoria: "quiksilver",
         preco: "R$ 380,00",
@@ -17,7 +74,9 @@ const produtosQuiksilver = [
         nome: "Boné Quiksilver Azul Clarinho",
         categoria: "quiksilver",
         preco: "R$ 180,00",
-        precoRegulagem: "R$ 220,00",
+        precoDescricao: "só o símbolo",
+        precoRegulagem: "R$ 200,00",
+        precoNome: "R$ 280,00",
         imagens: [
             "imagens/quiksilver/quiksilverazulclarinhofrente.jpg",
             "imagens/quiksilver/quiksilverazulclarinho.jpg",
@@ -121,7 +180,9 @@ const produtosQuiksilver = [
         nome: "Boné Quiksilver Letreiro",
         categoria: "quiksilver",
         preco: "R$ 180,00",
-        precoRegulagem: "R$ 220,00",
+        precoDescricao: "só o símbolo",
+        precoRegulagem: "R$ 200,00",
+        precoNome: "R$ 280,00",
         imagens: [
             "imagens/quiksilver/quiksilverletreiro.jpg"
         ],
@@ -142,7 +203,9 @@ const produtosQuiksilver = [
         nome: "Boné Quiksilver Preto e Vermelho",
         categoria: "quiksilver",
         preco: "R$ 180,00",
-        precoRegulagem: "R$ 220,00",
+        precoDescricao: "só o símbolo",
+        precoRegulagem: "R$ 200,00",
+        precoNome: "R$ 280,00",
         imagens: [
             "imagens/quiksilver/quiksilverpcv1.jpg",
             "imagens/quiksilver/quikv1.jpg"
@@ -153,7 +216,9 @@ const produtosQuiksilver = [
         nome: "Boné Quiksilver Cinza e Preto",
         categoria: "quiksilver",
         preco: "R$ 180,00",
-        precoRegulagem: "R$ 220,00",
+        precoDescricao: "só o símbolo",
+        precoRegulagem: "R$ 200,00",
+        precoNome: "R$ 280,00",
         imagens: [
             "imagens/quiksilver/quiksilverccp2.jpg",
             "imagens/quiksilver/quiksilverccp1.jpg",
